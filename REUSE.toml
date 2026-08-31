@@ -1,0 +1,7 @@
+version = 1
+
+[[annotations]]
+path = ["schemas/**", "examples/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Aquira"
+SPDX-License-Identifier = "MIT"
